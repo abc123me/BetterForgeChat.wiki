@@ -36,6 +36,7 @@ BetterForgeChat uses standard Forge configuration files found in your `config/` 
 	#  Enables or disables nicknames in the tab list
 	tabListNicknames = false
 ```
+The server must be restarted for any changes made in this file to take effect
 
 
 # Permissions
