@@ -1,22 +1,41 @@
 Welcome to the BetterForgeChat wiki!
 
 # Configuration
-BetterForgeChat uses standard Forge configuration files found in your `config/` directory as `config/bfcmod-common.toml`, these files can be edited by VIM or whatever Windows plebs use (I use Arch btw). The default configuration file (with comments stripped) is shown below:
+BetterForgeChat uses standard Forge configuration files found in your `config/` directory as `config/bfcmod-common.toml`, these files can be edited by VIM or whatever Windows plebs use (I use Arch btw). The default configuration file is shown below:
 ```toml
 [BetterForgeChatModConfig]
+	#  Controls the chat message format
+	#    $prefix is replaced by the user's prefix or nothing if the user has no prefix
+	#    $suffix is replaced by the user's suffix or nothing if the user has no suffix
+	#    $name is replaced by the user's name, or nickname if they have one
 	playerNameFormat = "$prefix$name$suffix"
+	#  Controls the chat message format
+	#    $time is replaced by the timestamp field or nothing if disabled
+	#    $name is replaced by the user's name, or nickname if they have one
+	#    $msg is replaced by the username's message (if you use it more then once it WILL break this mod)
 	chatMessageFormat = "$time | $name: $msg"
+	#  Timestamp format following the java SimpleDateFormat
+	#    Read more here: https://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html
 	timestampFormat = "HH:mm"
+	#  Enables or disables the filling in of timestamps
 	enableTimestamp = true
+	#  Enables or disables FTB essentials nickname integration
 	useFtbEssentials = true
+	#  Enables or disables LuckPerms integration
 	useLuckPerms = true
+	#  Permission name required to use color chat (automatically starts with "bfcmod.")
+	#    You probably shouldn't change this unless you really need to
 	coloredChatPermission = "chat.colors"
+	#  Permission name required to use styles in chat (automatically starts with "bfcmod.")
+	#    You probably shouldn't change this unless you really need to
 	styledChatPermission = "chat.styles"
+	#  Enables or disables custom tab list information
 	tabList = true
+	#  Enables or disables prefixes&suffixes in the tab list
 	tabListMetadata = true
+	#  Enables or disables nicknames in the tab list
 	tabListNicknames = false
 ```
-### Player name format `playerNameFormat`
 
 
 # Permissions
