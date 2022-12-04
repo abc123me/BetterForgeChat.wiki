@@ -1,5 +1,3 @@
-Welcome to the BetterForgeChat wiki!
-
 # Configuration
 BetterForgeChat uses standard Forge configuration files found in your `config/` directory as `config/bfcmod-common.toml`, these files can be edited by VIM or whatever Windows plebs use (I use Arch btw). The default configuration file is shown below:
 ```toml
