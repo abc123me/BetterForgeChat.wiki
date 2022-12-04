@@ -16,6 +16,7 @@ BetterForgeChat uses standard Forge configuration files found in your `config/` 
 	tabListMetadata = true
 	tabListNicknames = false
 ```
+### Player name format `playerNameFormat`
 
 
 # Permissions
