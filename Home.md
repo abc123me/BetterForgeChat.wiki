@@ -56,13 +56,14 @@ For some permisssion managers sometimes you may need to enable the physical comm
 ## Available permissions
 BetterForgeChat has the following available permissions:
 Permission node | Name | Description | Type | Default
----------------------------------------------------
-bfcmod.chat.colors|Chat colors|Enables/Disables colors in chat|boolean|true
-bfcmod.chat.styles|Chat styles|Enables/Disables styles in chat|boolean|true
-bfcmod.chat.styles.md|Chat markdown styling|Enables/Disables markdown styling in chat|boolean|true
-bfcmod.tablist.nickname|Tab list nicknames|Enables/Disables nicknames showing in the tab list|boolean|true
-bfcmod.tablist.metadata|Tab list metadata|Enables/Disables prefixes&suffixes showing in the tab list|boolean|true
-bfcmod.commands.colors|Colors command|Enables/Disables the "/colors" command|boolean|true
-bfcmod.commands.bfc.allowed|BetterForgeChat command|Enables/Disables the "/bfc" command|boolean|true
-bfcmod.commands.bfc.colors|BetterForgeChat colors sub-command|Enables/Disables the "/bfc colors" sub-command|boolean|true
-bfcmod.commands.bfc.info|BetterForgeChat info sub-command|Enables/Disables the "/bfc info" sub-command|boolean|true
+--------------- | ---- | ----------- | ---- | ------
+bfcmod.chat.colors | Chat colors | Enables/Disables colors in chat | boolean | true
+bfcmod.chat.styles | Chat styles | Enables/Disables styles in chat | boolean | true
+bfcmod.chat.styles.md | Chat markdown styling | Enables/Disables markdown styling in chat | boolean | true
+bfcmod.tablist.nickname | Tab list nicknames | Enables/Disables nicknames showing in the tab list | boolean | true
+bfcmod.tablist.metadata | Tab list metadata | Enables/Disables prefixes&suffixes showing in the tab list | boolean | true
+bfcmod.commands.colors | Colors command | Enables/Disables the "/colors" command | boolean | true
+bfcmod.commands.bfc.allowed | BetterForgeChat command | Enables/Disables the "/bfc" command | boolean | true
+bfcmod.commands.bfc.colors | BetterForgeChat colors sub-command | Enables/Disables the "/bfc colors" sub-command | boolean | true
+bfcmod.commands.bfc.info | BetterForgeChat info sub-command | Enables/Disables the "/bfc info" sub-command | boolean | true
+
